@@ -1,0 +1,10 @@
+{
+  "key_bindings": {
+    "left": "a",
+    "right": "d",
+    "accelerate": "w",
+    "brake": "s",
+    "reverse": "s",
+    "horn": "h"
+  }
+}

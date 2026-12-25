@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "virtual-steering-wheel"
+version = "0.2.0"
+description = "Drive games with hand gestures via webcam — no physical wheel needed."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "opencv-python",
+    "mediapipe",
+    "numpy",
+    "pynput",
+]
+
+[project.optional-dependencies]
+yaml = ["pyyaml"]
+joystick-windows = ["pyvjoy"]
+joystick-linux = ["python-uinput"]
+dev = ["pytest"]
+
+[project.scripts]
+virtual-steering-wheel = "app:main"
+
+[tool.setuptools]
+py-modules = [
+    "app", "config", "controller", "camera", "calibration",
+    "recorder", "output_backend", "hud", "gui_settings",
+]

@@ -1,0 +1,39 @@
+{
+  "camera_index": 0,
+  "flip_camera": true,
+  "show_angle": true,
+
+  "min_detection_confidence": 0.7,
+  "min_tracking_confidence": 0.5,
+
+  "dead_zone_deg": 12,
+  "release_zone_deg": 6,
+  "soft_zone_deg": 25,
+  "grace_frames": 8,
+
+  "pinch_close_ratio": 0.35,
+  "pinch_open_ratio": 0.55,
+  "pinch_debounce": 2,
+  "pinch_grace_frames": 6,
+
+  "gear_shift_enabled": true,
+  "fist_ratio_threshold": 0.22,
+  "fist_hold_frames": 10,
+
+  "horn_enabled": true,
+  "horn_open_palm_ratio": 0.9,
+
+  "output_backend": "keyboard",
+
+  "key_bindings": {
+    "left": "left",
+    "right": "right",
+    "accelerate": "up",
+    "brake": "down",
+    "reverse": "down",
+    "horn": "h"
+  },
+
+  "record_session": false,
+  "record_path": "session_log.csv"
+}

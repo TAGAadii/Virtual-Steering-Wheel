@@ -1,0 +1,22 @@
+# Core (required)
+opencv-python==4.11.0.86
+mediapipe==0.10.21
+numpy==1.26.4
+pynput==1.8.2
+
+# Optional: YAML config support (JSON works out of the box without this)
+# pyyaml
+
+# Optional: unit tests
+# pytest
+
+# Optional: analog joystick output backend (pick the one for your OS)
+# pyvjoy          ; Windows only, also requires the vJoy driver: https://sourceforge.net/projects/vjoystick/
+# python-uinput   ; Linux only, needs /dev/uinput access
+
+# macOS-only accessibility bindings used by pynput for global key events
+pyobjc-core==12.2.1; sys_platform == "darwin"
+pyobjc-framework-ApplicationServices==12.2.1; sys_platform == "darwin"
+pyobjc-framework-Cocoa==12.2.1; sys_platform == "darwin"
+pyobjc-framework-CoreText==12.2.1; sys_platform == "darwin"
+pyobjc-framework-Quartz==12.2.1; sys_platform == "darwin"
